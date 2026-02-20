@@ -1,0 +1,5 @@
+{
+  "name": "MediCode AI",
+  "description": "Global medical coding assistant powered by AI. Search, explain, and map ICD-11, ICD-10, CPT, and SNOMED CT codes.",
+  "requestFramePermissions": []
+}
